@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* MODE INDICATOR */
+#mode {
+  padding: 8px 16px;
+  font-weight: bold;
+  color: #00ff88;
+  border: 2px solid #00ff88;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+/* GRID */
+#container {
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-wrap: wrap;
+  border: 2px solid white;
+  user-select: none;
+}
+
+.square {
+  width: 10px;
+  height: 10px;
+  background-color: #222;
+}
